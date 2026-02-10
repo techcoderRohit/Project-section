@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EliteEvents</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head> 
+
+<body class="bg-gray-100 scroll-smooth">
+    <header>
+        <nav class="fixed top-0 left-0 w-full z-50 bg-black ">
+            <div class="flex items-center justify-between h-16 px-3 md:px-16">
+                <h1 class="text-white text-3xl font-bold ">
+                    Elite<span class="text-red-400 ">Events</span>
+                </h1>
+                <div class="ml-auto flex items-center gap-8">
+                    <ul class="hidden md:flex text-white text-lg space-x-6">
+                        <li><a href="#hero"
+                                class=" hover:text-red-400 hover:underline underline-offset-10 decoration-red-400 decoration-2 ">
+                                Home</a>
+                        </li>
+                        <li><a class="hover:text-red-400 hover:underline underline-offset-10 decoration-red-400 decoration-2 "
+                                href="#services">Services</a></li>
+                        <li><a class="hover:text-red-400 hover:underline underline-offset-10 decoration-red-400 decoration-2 "
+                                href="#gallery">Gallery</a></li>
+                        <li><a class="hover:text-red-400 hover:underline underline-offset-10 decoration-red-400 decoration-2 "
+                                href="#clients">Clients</a></li>
+                        <li><a class="hover:text-red-400 hover:underline underline-offset-10 decoration-red-400 decoration-2 "
+                                href="#contacts">Contact Us</a></li>
+                    </ul>
+                    <button id="menuBtn" class="md:hidden text-white text-2xl">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+            <ul id="mobileMenu" class="hidden flex-col bg-black text-white px-6 py-4 space-y-4 md:hidden">
+                <li><a href="#hero" >Home</a></li>
+                <li><a href="#services" >Services</a></li>
+                <li><a href="#gallery" >Gallery</a></li>
+                <li><a href="#clients" >Clients</a></li>
+                <li><a href="#contacts" >Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="hero" class="relative min-h-screen pt-20 overflow-hidden flex items-center justify-center">
+
+            <img class=" absolute inset-0 w-full h-full brightness-75 object-cover "
+                src="https://i.pinimg.com/1200x/07/b8/ba/07b8ba7b3d0d423d7030e55ef599480e.jpg" alt="">
+            <div class="absolute inset-0 bg-black/60 "></div> <!--Dark overlay-->
+
+            <div class=" relative text-center px-6 max-w-4xl">
+                <h1 class=" text-3xl sm:text-4xl md:text-6xl text-white font-bold ">Get the
+                    Best<br /><span class="text-red-400">Deals Always </span>
+                    Within Budget</h1>
+                <p class="mt-4 text-gray-200 text-base sm:text-lg ">Search events. Book with confidence.
+                    Relax and enjoy</p>
+
+                <div class="mt-6 flex flex-col sm:flex-row justify-center gap-4">
+                    <button class="bg-red-400 hover:bg-red-600 px-6 py-3 rounded-lg font-semibold text-white">
+                        Explore Events
+                    </button>
+                    <a class="border border-white px-6 py-3 rounded-lg text-white font-semibold hover:text-red-400 hover:border-red-400  "
+                        href="#contacts">Contact Us
+                    </a>
+                </div>
+                <div
+                    class="mt-10 bg-white rounded-lg md:rounded-full shadow-xl py-4 px-10 flex flex-col md:flex-row gap-4">
+
+                    <input type="text"
+                        class="bg-white text-gray-700 placeholder-gray-400 px-4 py-3 rounded-lg w-full focus:border-blue-300 focus:ring-2 focus:ring-blue-200 focus:outline-none"
+                        list="Options1" placeholder="Select City">
+                    <datalist id="Options1">
+                        <option value="Mumbai">
+                        <option value="New Delhi">
+                        <option value="Patna">
+                        <option value="Lucknow">
+                        <option value="Noida">
+                    </datalist>
+                    <div class=" md:h-10 w-px bg-gray-300"></div>
+                    <input type="text"
+                        class="bg-white text-gray-700 placeholder-gray-400 px-4 py-3 rounded-lg w-full  focus:border-blue-300 focus:outline-none focus:ring-2 focus:ring-blue-200"
+                        placeholder="Select vendor" list="Options2">
+                    <datalist id="Options2">
+                        <option value="Venues">
+                        <option value="Event Planner">
+                        <option value="Bridal Makeup">
+                        <option value="Photographer">
+                        <option value="Caterer">
+                    </datalist>
+                    <div class="md:h-10 w-px bg-gray-300"></div>
+                    <input type="text"
+                        class="bg-white px-4 py-3 rounded-lg w-full focus:border-blue-300 focus:outline-none focus:ring-2 focus:ring-blue-200 "
+                        placeholder="Select Ocassion" list="Options3">
+                    <datalist id="Options3">
+                        <option value="Cocktail Party">
+                        <option value="Birthday Party">
+                        <option value="Conference">
+                        <option value="Wedding Anniversary ">
+                        <option value="Corporate Event">
+                        <option value="Get Together">
+                        <option value="Corporate Trainings">
+                        <option value="Seminar">
+                        <option value="Exhibition">
+                    </datalist>
+                    <div class="relative flex-grow  ">
+                        <i class=" absolute top-4 left-2 text-white fa-solid fa-magnifying-glass"></i>
+                        <button
+                            class="text-white bg-red-400 hover:bg-red-600 font-semibold rounded-lg md:rounded-full px-8 py-3">Search</button>
+                    </div>
+                </div>
+        </section>
+        <section id="services" class="bg-black py-15">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-12 ">
+                    <h2 class="text-4xl font-bold text-white ">
+                        Our <span class="text-red-400">Services</span>
+                    </h2>
+                    <p class="mt-4 text-slate-400 max-w-2xl mx-auto">
+                        Everything you need to plan, manage and enjoy your events without stress
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="relative w-full max-w-sm rounded-lg overflow-hidden shadow-lg group">
+                        <img src="https://www.eventkepers.com/assets/img/services/coroporate-event.webp" alt="Service"
+                            class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" />
+                        <div class="absolute inset-0 bg-black/50"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-5 text-white">
+                            <h3 class="text-xl font-semibold mb-1">
+                                Corporate Event
+                            </h3>
+                            <p class="text-sm font-medium text-gray-200">
+                                Creating unforgettable events
+                            </p>
+                            <p class="text-xs text-gray-300 mt-2">
+                                tailored to your business needs.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="relative w-full max-w-sm rounded-lg overflow-hidden shadow-lg group">
+                        <img src="https://i.pinimg.com/1200x/1e/3c/83/1e3c83a917b62aaa0b1172e50ee86281.jpg"
+                            alt="Service"
+                            class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" />
+                        <div class="absolute inset-0 bg-black/50"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-5 text-white">
+                            <h3 class="text-xl font-semibold mb-1">
+                                Exhibition
+                            </h3>
+                            <p class="text-sm font-medium text-gray-200">
+                                Stall Design and Fabrication
+                            </p>
+                            <p class="text-xs text-gray-300 mt-2">
+                                Transform ideas into stunning realities
+                            </p>
+                        </div>
+                    </div>
+                    <div class="relative w-full max-w-sm rounded-lg overflow-hidden shadow-lg group">
+                        <img src="https://www.eventkepers.com/assets/img/services/photoShoot.jpg" alt="Service"
+                            class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" />
+                        <div class="absolute inset-0 bg-black/50"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-5 text-white">
+                            <h3 class="text-xl font-semibold mb-1">
+                                Photographers
+                            </h3>
+
+                            <p class="text-sm font-medium text-gray-200">
+                                Photographers, Cinema/Video, Pre-wedding
+                            </p>
+                        </div>
+                    </div>
+                    <div class="relative w-full max-w-sm rounded-lg overflow-hidden shadow-lg group">
+                        <img src="https://i.pinimg.com/736x/81/e9/25/81e925934b46cabf15214f57eaab48ea.jpg" alt="Service"
+                            class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" />
+                        <div class="absolute inset-0 bg-black/50"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-5 text-white">
+                            <h3 class="text-xl font-semibold mb-1">
+                                Award Ceremony
+                            </h3>
+                            <p class="text-sm font-medium text-gray-200">
+                                Banquet halls, Lawns/Farmhous..
+                            </p>
+                            <p class="text-xs text-gray-300 mt-2">
+                                Gatherings to grand celebrations
+                            </p>
+                        </div>
+                    </div>
+                    <div class="relative w-full max-w-sm rounded-lg overflow-hidden shadow-lg group">
+                        <img src="https://i.pinimg.com/736x/dc/a5/39/dca5394ddb2c823479cef50ec2cfac82.jpg" alt="Service"
+                            class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" />
+                        <div class="absolute inset-0 bg-black/50"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-5 text-white">
+                            <h3 class="text-xl font-semibold mb-1">
+                                Birthday Party
+                            </h3>
+                            <p class="text-sm font-medium text-gray-200">
+                                enjoy party with friends and family
+                            </p>
+                        </div>
+                    </div>
+                    <div class="relative w-full max-w-sm rounded-lg overflow-hidden shadow-lg group">
+                        <img src="https://i.pinimg.com/736x/c2/a5/ff/c2a5ffd4099b6569d09a7e9e52e629ad.jpg" alt="Service"
+                            class="w-full h-64 object-cover group-hover:scale-110 transition duration-500" />
+                        <div class="absolute inset-0 bg-black/50"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-5 text-white">
+                            <h3 class="text-xl font-semibold mb-1">
+                                DJ Night Party
+                            </h3>
+                            <p class="text-sm font-medium text-gray-200">
+                                mashup party enjoy
+                            </p>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <section id="gallery" class="bg-black py-15">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-12 ">
+                    <h2 class="text-4xl font-bold text-white ">
+                        Our<span class="text-red-400"> Gallery</span>
+                    </h2>
+                    <p class="mt-4 text-slate-400 max-w-2xl mx-auto">
+                        Everything you need to plan, manage and enjoy your events without stress
+                    </p>
+                </div>
+                <div class="overflow-hidden">
+                    <div class="flex gap-6 animate-slide whitespace-nowrap">
+                        <div class=" w-80 h-56 rounded-lg overflow-hidden shadow-lg group shrink-0">
+                            <img src="https://www.eventkepers.com/assets/img/services/coroporate-event.webp"
+                                alt="gallery"
+                                class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+                        </div>
+                        <div class=" w-80 h-56 rounded-lg overflow-hidden shadow-lg group shrink-0">
+                            <img src="https://www.eventkepers.com/assets/img/venue-gallery/6.jpg" alt="gallery"
+                                class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+                        </div>
+                        <div class=" w-80 h-56 rounded-lg overflow-hidden shadow-lg group shrink-0">
+                            <img src="https://www.eventkepers.com/assets/img/venue-gallery/7.jpg" alt="gallery"
+                                class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+                        </div>
+                        <div class=" w-80 h-56 rounded-lg overflow-hidden shadow-lg group shrink-0">
+                            <img src="https://www.eventkepers.com/assets/img/venue-gallery/appsquadz.webp" alt="gallery"
+                                class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+                        </div>
+                        <div class=" w-80 h-56 rounded-lg overflow-hidden shadow-lg group shrink-0">
+                            <img src="https://www.eventkepers.com/assets/img/banner/wedding-planner.webp" alt="gallery"
+                                class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+                        </div>
+                        <div class=" w-80 h-56 rounded-lg overflow-hidden shadow-lg group shrink-0">
+                            <img src="https://www.eventplus.co.in/wp-content/uploads/2023/12/image-25-1.png"
+                                alt="gallery"
+                                class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+                        </div>
+                        <div class=" w-80 h-56 rounded-lg overflow-hidden shadow-lg group shrink-0">
+                            <img src="https://www.eventplus.co.in/wp-content/uploads/2024/01/DSC_1997-Copy.jpg"
+                                alt="gallery"
+                                class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+                        </div>
+                        <div class=" w-80 h-56 rounded-lg overflow-hidden shadow-lg group shrink-0">
+                            <img src="https://i.pinimg.com/736x/c2/a5/ff/c2a5ffd4099b6569d09a7e9e52e629ad.jpg"
+                                alt="gallery"
+                                class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+                        </div>
+                        <div class=" w-80 h-56 rounded-lg overflow-hidden shadow-lg group shrink-0">
+                            <img src="https://www.eventplus.co.in/wp-content/uploads/2023/12/DSC_4369-Copy.jpg"
+                                alt="gallery"
+                                class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+                        </div>
+                        <div class=" w-80 h-56 rounded-lg overflow-hidden shadow-lg group shrink-0">
+                            <img src="https://www.eventplus.co.in/wp-content/uploads/2024/01/artist-3.jpg" alt="gallery"
+                                class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+                        </div>
+                        <div class=" w-80 h-56 rounded-lg overflow-hidden shadow-lg group shrink-0">
+                            <img src="https://i.pinimg.com/736x/dc/a5/39/dca5394ddb2c823479cef50ec2cfac82.jpg"
+                                alt="gallery"
+                                class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+                        </div>
+                        <div class=" w-80 h-56 rounded-lg overflow-hidden shadow-lg group shrink-0">
+                            <img src="https://i.pinimg.com/1200x/1e/3c/83/1e3c83a917b62aaa0b1172e50ee86281.jpg"
+                                alt="gallery"
+                                class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="clients" class="bg-black py-15">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-12 ">
+                    <h2 class="text-4xl font-bold text-white ">
+                        Our<span class="text-red-400"> Clients</span>
+                    </h2>
+                    <p class="mt-4 text-slate-400 max-w-2xl mx-auto">
+                        See what people say about our company
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+                    <div class="bg-white rounded-xl shadow-md p-6 hover:scale-95 transition duration-500">
+                        <div class="flex justify-center ">
+                            <img src="https://i.pinimg.com/736x/e6/62/29/e662297f7061b3973b7289eecc647ae9.jpg" alt=""
+                                class="w-25 h-25 rounded-full object-cover border-4 border-white shadow ">
+                        </div>
+                        <div class="text-center">
+                            <h4 class="mt-4 font-semibold text-gray-800">Armaan Podaar</h4>
+                            <p class="text-xs text-gray-500">Company CEO</p>
+                        </div>
+                        <p class="text-gray-600 text-sm mt-4">Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                            Pariatur suscipit amet rem cupiditate!</p>
+
+                    </div>
+                    <div class="bg-white rounded-xl shadow-md p-6 hover:scale-95 transition duration-500">
+                        <div class="flex justify-center">
+                            <img src="https://i.pinimg.com/736x/05/6c/85/056c85d23f30445c4ad7889967e6d9a1.jpg" alt=""
+                                class="w-25 h-25 rounded-full object-cover border-4 border-white shadow">
+                        </div>
+                        <div class="text-center">
+                            <h4 class="mt-4 font-semibold text-gray-800">Sai Deshmukh</h4>
+                            <p class="text-xs text-gray-500">Event Planner</p>
+                        </div>
+                        <p class="text-gray-600 text-sm mt-4">Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                            Pariatur suscipit amet rem cupiditate!</p>
+
+                    </div>
+                    <div class="bg-white rounded-xl shadow-md p-6 hover:scale-95 transition duration-500">
+                        <div class="flex justify-center">
+                            <img src="https://i.pinimg.com/1200x/06/17/8e/06178ea2726a517ee679c5785611e6b7.jpg" alt=""
+                                class="w-25 h-25 rounded-full object-cover border-4 border-white shadow">
+                        </div>
+                        <div class="text-center">
+                            <h4 class="mt-4 font-semibold text-gray-800">Abhishek Mittal</h4>
+                            <p class="text-xs text-gray-500">Conference Organizer</p>
+                        </div>
+                        <p class="text-gray-600 text-sm mt-4">Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                            Pariatur suscipit amet rem cupiditate!</p>
+
+                    </div>
+                    <div class="bg-white rounded-xl shadow-md p-6 hover:scale-95 transition duration-500">
+                        <div class="flex justify-center">
+                            <img src="https://i.pinimg.com/1200x/d9/b0/c4/d9b0c40107706b71b0470c01b3e23114.jpg" alt=""
+                                class="w-25 h-25 rounded-full object-cover border-4 border-white shadow">
+                        </div>
+                        <div class="text-center">
+                            <h4 class="mt-4 font-semibold text-gray-800">Nahar Goyal</h4>
+                            <p class="text-xs text-gray-500">Marketing Head</p>
+                        </div>
+                        <p class="text-gray-600 text-sm mt-4">Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                            Pariatur suscipit amet rem cupiditate!</p>
+
+                    </div>
+                    <div class="bg-white rounded-xl shadow-md p-6 hover:scale-95 transition duration-500">
+                        <div class="flex justify-center">
+                            <img src="https://i.pinimg.com/736x/97/29/82/972982ec787befacdc9df0bef36eb708.jpg" alt=""
+                                class="w-25 h-25 rounded-full object-cover border-4 border-white shadow">
+                        </div>
+                        <div class="text-center">
+                            <h4 class="mt-4 font-semibold text-gray-800">Ruchika Desai</h4>
+                            <p class="text-xs text-gray-500">Managing Director</p>
+                        </div>
+                        <p class="text-gray-600 text-sm mt-4">Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                            Pariatur suscipit amet rem cupiditate!</p>
+
+                    </div>
+                    <div class="bg-white rounded-xl shadow-md p-6 hover:scale-95 transition duration-500">
+                        <div class="flex justify-center">
+                            <img src="https://i.pinimg.com/736x/f6/61/ea/f661ea61616909838a9fbfeda0d2ea14.jpg" alt=""
+                                class="w-25 h-25 rounded-full object-cover border-4 border-white shadow">
+                        </div>
+                        <div class="text-center">
+                            <h4 class="mt-4 font-semibold text-gray-800">Abhira Sharma</h4>
+                            <p class="text-xs text-gray-500">Accountant Department</p>
+                        </div>
+                        <p class="text-gray-600 text-sm mt-4">Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                            Pariatur suscipit amet rem cupiditate!</p>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contacts" class="bg-black py-15">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-12 ">
+                    <h2 class="text-4xl font-bold text-white ">
+                        Contact<span class="text-red-400"> Us</span>
+                    </h2>
+                    <p class="mt-4 text-slate-400 max-w-2xl mx-auto">
+                        Easy & Quick event service booking
+                    </p>
+                </div>
+
+                <form>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-md font-medium text-red-400 mb-1">Full Name</label>
+                            <input type=" text" placeholder="Enter Your Name"
+                                class="w-full px-4 py-3 rounded-lg text-white placeholder-gray-400 border border-gray-300 focus:outline-none focus:border-red-400 ">
+                        </div>
+                        <div>
+                            <label class="block text-md font-medium text-red-400 mb-1">Email Address</label>
+                            <input type=" email" placeholder="Enter Your email"
+                                class="w-full px-4 py-3 rounded-lg text-white placeholder-gray-400 border border-gray-300 focus:outline-none focus:border-red-400 ">
+                        </div>
+                        <div>
+                            <label class="block text-md font-medium text-red-400 mb-1">Phone Number</label>
+                            <input type=" text" placeholder="Enter Phone number"
+                                class="w-full px-4 py-3 rounded-lg text-white placeholder-gray-400 border border-gray-300 focus:outline-none focus:border-red-400 ">
+                        </div>
+                        <div>
+                            <label class="block text-md font-medium text-red-400 mb-1">Select Service</label>
+                            <input type="text" list="datalistOptions4" placeholder="Select services"
+                                class="w-full px-4 py-3 placeholder-gray-400 text-white rounded-lg border border-gray-300 focus:outline-none focus:border-red-400 ">
+                            <datalist id="datalistOptions4">
+                                <option value="Cocktail Party">
+                                <option value="Birthday Party">
+                                <option value="Conference">
+                                <option value="Wedding Anniversary ">
+                                <option value="Corporate Event">
+                                <option value="Get Together">
+                                <option value="Corporate Trainings">
+                                <option value="Seminar">
+                                <option value="Exhibition">
+                            </datalist>
+                        </div>
+                    </div>
+                    <div class="mt-5">
+                        <label class=" block text-md font-medium text-red-400 mb-1">Message</label>
+                        <textarea rows="8" cols="10" placeholder="Tell us about your event....."
+                            class="w-full px-4 py-3 placeholder-gray-400 rounded-lg border border-gray-300 focus:outline-none focus:border-red-400"></textarea>
+
+                    </div>
+                    <div class="md:cols-span-2 text-center mt-4">
+                        <button type="submit"
+                            class="bg-red-400 hover:bg-red-600 text-white px-10 py-3 rounded-full font-semibold transition duration-300 shadow-md">Submit
+                            Enquiry</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+    <footer class="bg-black text-gray-300 pt-14">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-10">
+            <div>
+                <h2 class="text-white font-bold text-2xl">Elite<span class="text-red-400">Events</span></h2>
+                <p class="mt-4 text-sm text-gray-400 leading-relaxed">We provide professional event management services
+                    including exhibitions, weddings, corporate events and private parties.</p>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold text-white mb-6">Quick Links</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a class="hover:text-red-400 transition" href="#hero">Home</a></li>
+                    <li><a class="hover:text-red-400 transition" href="#services">Services</a></li>
+                    <li><a class="hover:text-red-400 transition" href="#gallery">Gallery</a></li>
+                    <li><a class="hover:text-red-400 transition" href="#clients">Clients</a></li>
+                    <li><a class="hover:text-red-400 transition" href="#contacts">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold text-white mb-6">Our Services</h3>
+                <ul class="space-y-2 text-sm">
+                    <li class="hover:text-red-400 transition ">
+                        Exhibition Stall Design
+                    </li>
+                    <li class="hover:text-red-400 transition ">
+                        Wedding Planning
+                    </li>
+                    <li class="hover:text-red-400 transition ">
+                        Corporate Events
+                    </li>
+                    <li class="hover:text-red-400 transition ">
+                        Birthday Parties
+                    </li>
+                    <li class="hover:text-red-400 transition ">
+                        Award Ceremony
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold text-white mb-6">Contact Us</h3>
+                <ul class="space-y-3 text-sm">
+                    <li><i class="fa-solid fa-location-dot text-red-400"></i> Lucknow, India</li>
+                    <li><i class="fa-solid fa-phone text-red-400"></i> +91 9044364813</li>
+                    <li><i class="fa-regular fa-envelope text-red-400"></i> info@eliteEvents.com</li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="border-1 border-gray-700 mt-12">
+            <div class="max-w-7xl mx-auto px-6 py-4 text-sm text-gray-400">
+
+                <p class="text-center">
+                    &copy; 2026 EliteEvents. Designed & Built with❤️ by Rohit Modi
+                </p>
+            </div>
+
+        </div>
+
+    </footer>
+
+   <script src="script.js"></script>
+</body>
+
+</html>
